@@ -1,0 +1,327 @@
+Here is a clean, single-file modern portfolio template that you can immediately save as an `index.html` file and upload directly to your GitHub repository (or configure via GitHub Pages).
+
+### Step-by-Step Instructions to Deploy:
+
+1. Create a new public repository on GitHub named `yourusername.github.io` (replace `yourusername` with your actual GitHub username).
+2. Create a new file inside that repository named `index.html`.
+3. Copy the code below, paste it into that file, and replace the placeholder social media links (`href="#"`) with your actual URLs.
+4. Commit the changes. Your website will be live at `[https://yourusername.github.io](https://yourusername.github.io)`.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sooraj JP | Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --text-color: #e2e8f0;
+            --accent-color: #38bdf8;
+            --card-bg: #1e293b;
+            --border-color: #334155;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 0 20px;
+        }
+
+        header {
+            max-width: 900px;
+            margin: 40px auto;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: var(--accent-color);
+            font-size: 1.2rem;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .contact-links a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-size: 0.95rem;
+            background: var(--card-bg);
+            padding: 8px 16px;
+            border-radius: 20px;
+            border: 1px solid var(--border-color);
+            transition: all 0.3s ease;
+        }
+
+        .contact-links a:hover {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+
+        main {
+            max-width: 900px;
+            margin: 0 auto 60px auto;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            color: #fff;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+        }
+
+        .about-text {
+            font-size: 1.05rem;
+            color: #cbd5e1;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            padding: 20px;
+            border-radius: 8px;
+            transition: transform 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+        }
+
+        .card h3 {
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            font-size: 0.95rem;
+        }
+
+        .card .date {
+            color: var(--accent-color);
+            font-size: 0.85rem;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .skill-group h3 {
+            font-size: 1rem;
+            color: var(--accent-color);
+            margin-bottom: 8px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tag {
+            background: #334155;
+            color: #fff;
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+
+        ul.list-items {
+            list-style-type: none;
+        }
+
+        ul.list-items li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 10px;
+            color: #cbd5e1;
+        }
+
+        ul.list-items li::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: var(--accent-color);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            font-size: 0.85rem;
+            color: #64748b;
+            border-top: 1px solid var(--border-color);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sooraj JP</h1>
+        <p class="subtitle">B.Tech Information Technology Student</p>
+        <div class="contact-links">
+            <a href="mailto:soorajjeyan@gmail.com">soorajjeyan@gmail.com</a>
+            <a href="tel:+919486484160">+91 9486484160</a>
+            <a href="#" target="_blank">LinkedIn</a>
+            <a href="#" target="_blank">GitHub</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>Profile</h2>
+            <p class="about-text">
+                Motivated and self-driven B.Tech Information Technology student with strong programming, problem-solving, and software development skills. Seeking opportunities to apply technical knowledge and contribute effectively to innovative projects.
+            </p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div class="grid">
+                <div class="card">
+                    <p class="date">2023 - 2027</p>
+                    <h3>B.Tech Information Technology</h3>
+                    <p>Mepco Schlenk Engineering College, Sivakasi</p>
+                    <p style="margin-top: 5px; color: var(--accent-color);">CGPA: 8.30 (up to 6th Sem)</p>
+                </div>
+                <div class="card">
+                    <p class="date">2022 - 2023</p>
+                    <h3>Higher Secondary Certificate (HSC)</h3>
+                    <p>Bethany Navajeevan Matric Higher Secondary School</p>
+                    <p style="margin-top: 5px; color: var(--accent-color);">Score: 87%</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <div class="skills-container">
+                <div class="skill-group">
+                    <h3>Programming Languages</h3>
+                    <div class="tags">
+                        <span class="tag">Java</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">C</span>
+                        <span class="tag">C++</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Database Technologies</h3>
+                    <div class="tags">
+                        <span class="tag">SQL</span>
+                        <span class="tag">MongoDB</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Web & Core Tools</h3>
+                    <div class="tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">MATLAB</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Dispensary Management System</h3>
+                    <p>Developed a complete tracking and administration platform using NetBeans.</p>
+                </div>
+                <div class="card">
+                    <h3>Skip List Data Structure</h3>
+                    <p>Implemented a functional Skip List from scratch and demonstrated its real-world application efficiencies.</p>
+                </div>
+                <div class="card">
+                    <h3>Block Breaker Game</h3>
+                    <p>Built a standard multi-level 2D arcade game using Python and the Pygame library.</p>
+                </div>
+                <div class="card">
+                    <h3>Consumer-Dispatcher-Producer Implementation</h3>
+                    <p>Engineered a concurrency management application showcasing multi-threading and OS resource allocation concepts.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="certifications">
+            <h2>Certifications</h2>
+            <ul class="list-items">
+                <li>AWS Certified AI Practitioner (2026)</li>
+                <li>Data Analytics Using Python - NPTEL (2024)</li>
+                <li>Foundations of R - NPTEL (2024)</li>
+                <li>English for Technical Professionals - IEEE (2023)</li>
+                <li>Yoga for Youth Empowerment (2024)</li>
+            </ul>
+        </section>
+
+        <section id="achievements">
+            <h2>Achievements & Highlights</h2>
+            <ul class="list-items">
+                <li><strong>Second Place:</strong> Watt a Climb Event, SSN College, Chennai (2025)</li>
+                <li><strong>Scholarship:</strong> Mepco Management Scholarship for maintaining a CGPA above 8.0 (2023, 2024, 2025)</li>
+                <li><strong>Hackathon:</strong> Active participant at Prince College, Chennai (2024)</li>
+                <li><strong>Conclaves:</strong> Attended the AI Conclave at Mepco Schlenk Engineering College (2024)</li>
+            </ul>
+        </section>
+
+        <section id="additional">
+            <div class="grid">
+                <div class="card">
+                    <h3>Languages</h3>
+                    <p>English, Tamil, Hindi, Malayalam</p>
+                </div>
+                <div class="card">
+                    <h3>Memberships</h3>
+                    <p>Google Students Club, Readers Club</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sooraj JP. Built with HTML & CSS.</p>
+    </footer>
+
+</body>
+</html>
+
+```
